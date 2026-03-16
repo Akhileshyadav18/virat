@@ -1,0 +1,3 @@
+app.logs
+secrets.json
+.*logs
